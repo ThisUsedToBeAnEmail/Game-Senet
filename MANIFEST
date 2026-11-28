@@ -56,9 +56,8 @@ t/31-options.t
 t/32-history.t
 t/33-synopsis.t
 t/34-house-flags.t
+t/35-save.t
 t/manifest.t
 t/pod-coverage.t
 t/pod.t
 xt/implicit-sys.t
-META.yml                                 Module YAML meta-data (added by MakeMaker)
-META.json                                Module JSON meta-data (added by MakeMaker)
